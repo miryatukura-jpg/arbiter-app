@@ -1,11 +1,10 @@
 node_modules/
-.env
-.env.local
 *.env
 !.env.example
 *.log
 .DS_Store
 dist/
+storybook-static/
 
 # Cross-repo integration harness (#152)
 # Local checkouts of the sibling repos pulled at their pinned-compatible versions
@@ -16,3 +15,4 @@ e2e/**/node_modules/
 
 # landing/ local backend override (#44); see landing/config.example.js
 landing/config.js
+config.bat
